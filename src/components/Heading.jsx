@@ -23,7 +23,7 @@ const Heading = ({head,highlights,p1,p2}) => {
     return (
         <div className='text-center'>
             <h1 className='text-[#ffffff] font-clash font-semibold text-[28px] md:text-[40px] leading-[100%] tracking-[0%] align-middle uppercase xl:mx-[200px]'>{renderHeading()}</h1>
-            {p1 && <p className='mt-3 text-[#ffffff] font-inter font-normal text-[14px] md:text-[18px] leading-[24px] tracking-[0%] text-center align-middle'>{p1}  {p2 && <span className='md:block'>{p2}</span>}</p>}
+            {p1 && <p className='mt-3 text-[#B8B8B8] font-inter font-normal text-[14px] md:text-[18px] leading-tight tracking-[0%] text-center align-middle'>{p1}  {p2 && <span className='md:block'>{p2}</span>}</p>}
         </div>
     )
 }

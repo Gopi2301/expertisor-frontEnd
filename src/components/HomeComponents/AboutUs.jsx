@@ -76,13 +76,13 @@ const AboutUs = () => {
                                     <img src={assets.sathish} alt="" className='hidden sm:block' />
                                 </div>
 
-                                <p className='mt-4 text-[#B8B8B8] font-inter font-normal text-[16px] sm:text-[18px] leading-[20px] sm:leading-[22px] tracking-[0%] align-middle'>We saw the gap-education teaches, but reality demands more. Today, learning goes beyond classrooms, with YouTubers making complex topics simple.</p>
+                                <p className='mt-4 text-[#B8B8B8] font-inter font-normal text-[16px] sm:text-[18px] leading-[20px] sm:leading-[22px] tracking-[0%] align-middle'>We saw the gap ,education teaches but reality demands more. True mastery comes from learning directly from those who have done it, implemented it, and created real impact.</p>
 
-                                <p className='mt-4 text-[#B8B8B8] font-inter font-normal text-[16px] sm:text-[18px] leading-[20px] sm:leading-[22px] tracking-[0%] align-middle'>So, we built Expertisor Academy-where friendly creators become mentors, making quality learning accessible to everyone.</p>
+                                <p className='mt-4 text-[#B8B8B8] font-inter font-normal text-[16px] sm:text-[18px] leading-[20px] sm:leading-[22px] tracking-[0%] align-middle'>That is why we built Expertisor Academy, a platform where impact driven creators become mentors.</p>
 
-                                <p className='mt-4 text-[#B8B8B8] font-inter font-normal text-[16px] sm:text-[18px] leading-[20px] sm:leading-[22px] tracking-[0%] align-middle'>We're on a mission to impact 1 million students' lives.</p>
+                                <p className='mt-4 text-[#B8B8B8] font-inter font-normal text-[16px] sm:text-[18px] leading-[20px] sm:leading-[22px] tracking-[0%] align-middle'>From a small idea to thousands of students impacted, we are now on a mission to build the world’s biggest creator ecosystem and empower millions of learners with practical, real world education.</p>
 
-                                <p className='mt-4 text-[#B8B8B8] font-inter font-normal text-[16px] sm:text-[18px] leading-[20px] sm:leading-[22px] tracking-[0%] align-middle'>Our Philosophy: Top-quality education should be affordable and driven by value. Money is a by-product of creating real impact</p>
+                                <p className='mt-4 text-[#B8B8B8] font-inter font-normal text-[16px] sm:text-[18px] leading-[20px] sm:leading-[22px] tracking-[0%] align-middle'>We believe top quality education should be affordable and driven by value. Money is only a by product of creating real impact.</p>
 
                             </div>
                         </div>

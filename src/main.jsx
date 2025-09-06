@@ -46,7 +46,6 @@ root.render(
   // <BrowserRouter> must wrap your entire application (or at least the part that uses routing)
   // to provide the necessary routing context.
   <BrowserRouter>
-    
     {/* By wrapping <App /> with <CourseContextProvider>, you ensure that any component
         inside <App> can access the course context via the `useContext` hook. */}
     <CourseContextProvider>

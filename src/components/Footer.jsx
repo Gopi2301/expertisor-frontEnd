@@ -2,54 +2,189 @@ import React from 'react';
 import { FaYoutube, FaTwitter, FaFacebookF, FaLinkedinIn, FaInstagram } from 'react-icons/fa';
 import { SiGoogleplay, SiAppstore } from 'react-icons/si';
 import { assets } from '../assets/assets';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
+import { pages } from '../constants/pages';
+
 
 const Footer = () => {
+  const location = useLocation();
+  const slug = location.pathname.split("/").filter(Boolean)[0];
+
+  // Find if slug exists in the array
+  const footerPage = pages.slugs_footer.find(item => item.path === slug);
+
+
+
   return (
-    <footer className="bg-black text-white px-3 sm:px-14 lg:px-20 mt-12 mb-6">
-      <div>
+    <footer className="bg-black text-white px-3 sm:px-14 lg:px-20 mt-10 mb-32">
+      {!footerPage &&
         <div>
+          <hr className="border-[#353535] mb-10" />
+
+          <div className="grid grid-cols-2 sm:grid-cols-4 xl:grid-cols-6 gap-5 ">
+
+            {/* Column 1: Logo + About + Social */}
+            <div className="col-span-2 sm:col-span-4 md:col-span-2">
+              <img src={assets.logo_ex} alt="Expertisor" className="mb-4 h-10" />
+              <p className="text-[#8A8A8A] font-inter font-normal text-[14px] leading-5 tracking-normal">
+Expertisor Academy was founded by two college-broken minds with one big vision to bridge the gap between education and what reality demands. We believe true mastery comes from learning directly from those who have done it, implemented it, and created real impact.
+              </p>
+              <p className=" text-[#8A8A8A] mt-4 font-inter font-normal text-[14px] leading-5 tracking-normal">
+What began as a small idea has now impacted thousands of students. We are now on a mission to build the world’s biggest creator ecosystem and empower millions of learners with practical, real-world education. We believe top-quality education should be affordable and driven by value, Money is a by product of creating real impact.
+              </p>
+
+              {/* Social Icons */}
+              <div className="flex gap-3 mt-6 flex-wrap">
+                <a href="#" className="p-2 bg-[#101010] border border-[#353535] rounded-md">
+                  <FaYoutube className="h-5 w-5" />
+                </a>
+                <a href="#" className="p-2 bg-[#101010] border border-[#353535] rounded-md">
+                  <FaTwitter className="h-5 w-5" />
+                </a>
+                <a href="#" className="p-2 bg-[#101010] border border-[#353535] rounded-md">
+                  <FaFacebookF className="h-5 w-5" />
+                </a>
+                <a href="#" className="p-2 bg-[#101010] border border-[#353535] rounded-md">
+                  <FaLinkedinIn className="h-5 w-5" />
+                </a>
+                <a href="#" className="p-2 bg-[#101010] border border-[#353535] rounded-md">
+                  <FaInstagram className="h-5 w-5" />
+                </a>
+              </div>
+            </div>
+
+            {/* Column 2: Categories */}
+            <div className='sm:col-span-2 md:col-span-1 '>
+              <h3 className="font-inter font-medium text-[12px] leading-5 tracking-normal text-[#8A8A8A] uppercase mb-3">CATEGORIES</h3>
+              <ul className="space-y-[10px] font-inter font-normal text-[14px] leading-[100%] tracking-normal align-middle text-[#FFFFFF] ">
+                <li>Technology</li>
+                <li>Civil</li>
+                <li>Architecture</li>
+                <li>Business</li>
+              </ul>
+            </div>
+
+            {/* Column 3: Popular Courses */}
+            <div className='sm:col-span-2 md:col-span-1'>
+              <h3 className="font-inter font-medium text-[12px] leading-5 tracking-normal text-[#8A8A8A] uppercase mb-3">POPULAR COURSES</h3>
+              <ul className="space-y-[10px]  font-inter font-normal text-[14px] leading-[100%] tracking-normal align-middle text-[#FFFFFF]">
+                <li>Full stack development</li>
+                <li>Cloud computing</li>
+                <li>BIM</li>
+                <li>3ds Max</li>
+                <li>Reels Amazon affiliate</li>
+              </ul>
+            </div>
+
+            {/* Column 4: Bundle Courses */}
+            <div className=' sm:col-span-2 xl:col-span-1'>
+              <h3 className="font-inter font-medium text-[12px] leading-5 tracking-normal uppercase text-[#8A8A8A] mb-3">BUNDLE COURSES</h3>
+              <ul className="space-y-[10px] text-[#FFFFFF] font-inter font-normal text-[14px] leading-[100%] tracking-normal align-middle ">
+                <li>Full stack development</li>
+                <li>Cloud computing</li>
+                <li>BIM</li>
+                <li>3ds Max</li>
+                <li>Reels Amazon affiliate</li>
+              </ul>
+            </div>
+
+            {/* Column 5: Company */}
+            <div className='xl:col-span-1 sm:col-span-2'>
+              <h3 className="font-inter font-medium text-[12px] leading-5 tracking-normal text-[#8A8A8A] uppercase mb-3">COMPANY</h3>
+              <ul className="space-y-[10px] text-[#FFFFFF] font-inter font-normal text-[14px] leading-[100%] tracking-normal align-middle">
+                <li><Link to="#">About us</Link></li>
+                <li><Link to="#">Contact us</Link></li>
+                <li><Link to="/termsandservices">Terms and Conditions</Link></li>
+                <li><Link to="/privacypolicy">Privacy policy</Link></li>
+                <li><Link to="/RefundAndCertificationPolicy">Refund policy</Link></li>
+              </ul>
+            </div>
+          </div>
+
+          {/* Divider */}
+          <hr className="border-[#353535] my-8" />
+
+          {/* Bottom Section */}
+          <div className="flex  text-[#8A8A8A] justify-center pb-6">
+            <p className="text-center ">
+              © {new Date().getFullYear()} Expertisor academy. All Rights Reserved
+            </p>
+            {/* <div className="flex gap-3 flex-wrap justify-center md:justify-end">
+          <a href="#"><img src={assets.gplay_footer} alt="Google Play" className="h-10" /></a>
+          <a href="#"><img src={assets.refer_footer} alt="Refer & Earn" className="h-10" /></a>
+        </div> */}
+          </div>
+        </div>}
+
+
+      {footerPage &&
+        <div >
           <hr className='border-[#353535]' />
-          <div className='grid grid-cols-6 gap-4 items-center py-10'>
-            <div className='col-span-6  md:col-span-4'>
+
+
+          <div className='text-center my-10'>
+            <div className="flex justify-center items-center mb-4">
               <img src={assets.logo_ex} alt="" />
-              <p className='font-inter font-normal text-[14px] leading-[20px] tracking-normal mt-4'>Expertisor is the first Creator-Mentor platform, built by two passionate, college-broken minds with a mission to connect students with their favorite YouTubers and creators for real mentorship. </p>
-              <p className='mt-4 font-inter font-normal text-[14px] leading-[20px] tracking-normal'>What began as a small idea has now impacted thousands of students, bridging the gap between learning and real-world experience. We are on a mission to build a community of 1 million Creator-Mentors to inspire and empower lakhs of students across the world.</p>
             </div>
 
-            {/* logos */}
-            <div className='col-span-6 sm:col-span-3 md:col-span-1'>
-              <p className='mb-2 font-medium text-[16px] leading-[30px]'>Follow us on:</p>
+            <p className="max-w-3xl mx-auto text-sm leading-5 font-inter font-normal tracking-normal">
+Expertisor Academy was founded by two college-broken minds with one big vision to bridge the gap between education and what reality demands. We believe true mastery comes from learning directly from those who have done it, implemented it, and created real impact.
+            </p>
+            <p className="max-w-3xl mx-auto mt-3 md:mt-5 text-sm leading-5 font-inter font-normal tracking-normal">
+What began as a small idea has now impacted thousands of students. We are now on a mission to build the world’s biggest creator ecosystem and empower millions of learners with practical, real-world education. We believe top-quality education should be affordable and driven by value, Money is a by product of creating real impact.
+            </p>
 
-              <div className='flex flex-wrap gap-2'>
-                <a href="https://www.youtube.com/channel/UC9I-pJ1bJ08igDl8XzNHhrA " className=''><div className='py-[10px] px-[8px] bg-[#101010] rounded-md border border-[#353535]'><img src={assets.y_icon} alt="" className='h-5 w-5 ' /></div></a>
-                <a href="https://www.facebook.com/profile.php?id=61573170590326"><div className='py-[10px] px-[8px] bg-[#101010] rounded-md border border-[#353535]'><img src={assets.face_i} alt="" className=' h-5 w-5' /></div></a>
-                <a href="https://www.linkedin.com/company/expertisor-academy/?viewAsMember=true py-[10px] px-[8px] bg-[#101010] rounded-md border border-[#353535]"><div className='py-[10px] px-[8px] bg-[#101010] rounded-md border border-[#353535]'><img src={assets.link_i} alt="" className='h-5 w-5 ' /></div></a>
-                <a href="https://www.instagram.com/expertisor_official?igsh=cmxwMG4xaW1ydTll "><div className='py-[10px] px-[8px] bg-[#101010] rounded-md border border-[#353535]'><img src={assets.insta_i} alt="" className=' h-5 w-5' /></div></a>
 
-              </div>
-            </div>
 
-            {/* download */}
 
-            <div className='flex  sm:justify-center col-span-6 sm:col-span-3 md:col-span-1'>
-              <div className='flex flex-row flex-wrap sm:flex-col gap-3'>
-                <a href="https://play.google.com/store/apps/details?id=triggerupacademy.com "><img src={assets.gplay_footer} alt="" /></a>
-                <a href=""><img src={assets.refer_footer} alt="" /></a>
-              </div>
+            <div className="flex flex-wrap justify-center text-[#8A8A8A] gap-4 md:gap-6 mt-8 text-sm">
+              {footerPage && (
+                <Link to={footerPage.link} className="hover:text-[#ffffff]">
+                  {footerPage.name}
+                </Link>
+              )}
+
+              <Link to="/termsandservices" className="hover:text-[#ffffff]">
+                Terms and Conditions
+              </Link>
+              <Link to="/privacypolicy" className="hover:text-[#ffffff]">
+                Privacy Policy
+              </Link>
+              <Link to="/RefundAndCertificationPolicy" className="hover:text-[#ffffff]">
+                Refund Policy
+              </Link>
             </div>
 
           </div>
-          <hr className='border-[#353535]' />
 
-          <div className='flex gap-2 flex-wrap mt-4'>
-            <p className='order-3 sm:order-1 text-[#8A8A8A] font-inter font-normal text-[14px] leading-[26px]'>© {new Date().getFullYear()} Expertisor academy.  All Rights Reserved</p>
-            <Link to={"/termsandservices"} className='order-1 text-[#8A8A8A] font-inter font-normal text-[14px] leading-[26px] text-center align-middle underline underline-offset-2 decoration-solid'>Terms and Conditions</Link>
-            <Link to={"/privacypolicy"} className='order-2 sm:order-3 text-[#8A8A8A] font-inter font-normal text-[14px] leading-[26px] text-center align-middle underline underline-offset-2 decoration-solid'>Privacy Policy</Link>
-            <Link to={"/RefundAndCertificationPolicy"} className='order-2 sm:order-3 text-[#8A8A8A] font-inter font-normal text-[14px] leading-[26px] text-center align-middle underline underline-offset-2 decoration-solid'>Refund Policy</Link>
+
+
+          <hr className="border-[#353535] mb-6" />
+
+          <div className="flex justify-center">
+            <p className='text-[#8A8A8A] font-inter font-normal text-sm leading-none tracking-normal align-middle'>© {new Date().getFullYear()} Expertisor academy. All Rights Reserved</p>
+
+            {/* <div className="flex items-center gap-3">
+          <a href="#">
+            <img
+              src={assets.gplay_footer}
+              alt="Get it on Google Play"
+              className="h-10"
+            />
+          </a>
+
+          <a href="#">
+            <img
+              src={assets.refer_footer}
+              alt="Get it on Google Play"
+              className="h-10"
+            />
+          </a>
+        </div> */}
           </div>
-        </div>
-      </div>
+
+        </div>}
+
     </footer>
   );
 };

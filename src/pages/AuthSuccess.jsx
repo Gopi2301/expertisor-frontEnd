@@ -10,30 +10,31 @@ const AuthSuccess = () => {
   useEffect(() => {
     // --- 1. Extract Tokens from the URL ---
     const appToken = searchParams.get('appToken');
-    // ✅ FIX: Changed 'ssoToken' to 'graphyToken' to match the server's redirect URL.
-    const graphyToken = searchParams.get('graphyToken');
+    // ✅ FIX: The server sends the Graphy token with the parameter name 'ssoToken'.
+    // We must get the correct parameter here.
+    const ssoToken = searchParams.get('ssoToken');
 
     // --- 2. Validate and Store Tokens ---
     // Check if both required tokens are present in the URL.
-    if (appToken && graphyToken) {
-      console.log('Tokens received successfully. Storing and redirecting.');
+    if (appToken && ssoToken) {
       
+      // We will store the tokens with consistent names in localStorage for easier use elsewhere.
+      // The `ssoToken` from the URL will be stored as `graphyToken`.
       const userInfo = {
         appToken: appToken,
-        graphyToken: graphyToken,
+        graphyToken: ssoToken, // Store the ssoToken as graphyToken
       };
 
-      // Store the tokens in localStorage so the rest of the app can use them.
       localStorage.setItem('userInfo', JSON.stringify(userInfo));
 
-      // --- 3. Redirect to the User Dashboard or Homepage ---
-      // The `replace: true` option is important to clear the auth success page from browser history.
+      // --- 3. Redirect to Homepage ---
       navigate('/', { replace: true });
+      window.location.reload();
 
     } else {
       // --- 4. Handle Failure ---
-      console.error("AuthSuccess page reached without 'appToken' or 'graphyToken' URL parameters.");
-      navigate('/?error=frontend_token_missing', { replace: true });
+      console.error("AuthSuccess page reached without 'appToken' or 'ssoToken' URL parameters.");
+      navigate('/?error=auth_failed', { replace: true });
     }
   }, [searchParams, navigate]);
 

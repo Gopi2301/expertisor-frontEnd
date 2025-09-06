@@ -3,6 +3,24 @@
 /* --- 1. Tailwind CSS Directives --- */
 /* These lines are essential for Tailwind CSS. They inject Tailwind's base styles,
    component classes, and utility classes into your CSS build. */
+
+/* Google Fonts: Inter */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* Self-hosted Clash Display Variable */
+@font-face {
+  font-family: "Clash Display Variable";
+  src: url("/src/assets/fonts/ClashDisplay-Variable.woff2") format("woff2"),
+       url("/src/assets/fonts/ClashDisplay-Variable.woff") format("woff");
+  font-weight: 200 700; /* adjust based on available range */
+  font-style: normal;
+}
+
+
+
+
+
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;

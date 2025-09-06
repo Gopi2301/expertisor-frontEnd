@@ -1,6 +1,6 @@
 import React from 'react'
 import { pages } from '../../constants/pages'
-import StartButton from './StartButton'
+import StartButton from '../StartButton'
 
 const Mission = ({mission_det}) => {
     return (

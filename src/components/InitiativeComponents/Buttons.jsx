@@ -1,19 +1,20 @@
 import React from 'react'
-import JoinNowButton from '../JoinNowButton';
-
+// import { getUTMQueryString } from '../../../utils/utmUtils';
 
 
 const Buttons = () => {
     
-  
+    // const utmQuery = getUTMQueryString();
     return (
         <div className='sm:flex justify-center gap-4 mt-6 '>
 
-            <div className='flex justify-center cursor-pointer'>
-                <JoinNowButton className='flex justify-center items-center border-[#B6AC00] bg-[#FFF761] border rounded-[4px]  w-[335px] sm:w-[251px] h-[40px] font-inter font-semibold text-black  text-[16px] leading-[100%] tracking-[0%] align-middle '>
-                    Join Now
-                </JoinNowButton>
-            </div>
+            <a href={`https://learn.expertisoracademy.in/courses/MasterTech-Creator-Mentorship-Program-67ec2a9a57589948c89aa275/`} target="_blank" rel="noopener noreferrer" className="cursor-pointer">
+                <div className='flex justify-center cursor-pointer'>
+                    <div className='flex justify-center items-center border-[#B6AC00] bg-[#FFF761] border rounded-[4px]  w-[335px] sm:w-[251px] h-[40px] '>
+                        <button className='font-inter font-semibold text-black  text-[16px] leading-[100%] tracking-[0%] align-middle '>Join Now</button>
+                    </div>
+                </div>
+            </a>
 
 
 

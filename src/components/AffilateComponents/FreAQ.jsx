@@ -16,7 +16,7 @@ const FreAQ = ({data}) => {
 
 
     return (
-        <div className='px-3 sm:px-14 lg:px-20 py-14 md:py-24 bg-black'>
+        <div className='px-3 sm:px-14 lg:px-20 py-12 md:py-24 bg-black'>
             <div>
                 <div>
                     <h2 className='font-clash font-semibold not-italic text-[28px] md:text-[40px] leading-[100%] tracking-[2%] text-center align-middle uppercase'>Frequently Asked Questions <span className='text-yellow'>(FAQ)</span></h2>

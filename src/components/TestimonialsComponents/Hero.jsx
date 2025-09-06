@@ -7,12 +7,12 @@ const Hero = () => {
 
     const videos = {
         id: 1,
-        url: "https://www.youtube.com/embed/vLlD6MxPGGM",
+        url: "https://www.youtube.com/embed/vLlD6MxPGGM?si=n09IZ8H93zLuoQ-c",
         thumbnail: "https://img.youtube.com/vi/vLlD6MxPGGM/hqdefault.jpg"
     };
 
-    const [playing, setPlaying] = useState(false);
 
+    const [playing, setPlaying] = useState(false);
 
     return (
         <>
@@ -29,7 +29,7 @@ const Hero = () => {
                             <div className='flex gap-2 p-2 border border-[#FFFFFF] items-center rounded-lg'>
                                 <img src={assets.icon} alt="" />
                                 <img src={assets.star_i} alt="" className='w-6 h-6' />
-                                <p className='text-[#DBDBDB] font-inter'>4.9 (7462 reviews)</p>
+                                <p className='text-[#DBDBDB] font-inter text-nowrap'>4.9 (7462 reviews)</p>
                             </div>
                         </div>
                         <h1 className='text-[#ffff] text-[40px] sm:text-[54px] lg:text-[84px] font-semibold font-clash my-4  leading-[41px] sm:leading-[65px] lg:leading-[92px] '>Trusted by <span className='text-yellow'>3714+</span> <span className='md:block'>Empowered Learners</span></h1>
@@ -45,6 +45,7 @@ const Hero = () => {
                             backdropFilter: 'blur(5px)'
                         }}>
 
+
                             {playing !== 1 ? (
                                 <div className="absolute inset-0 cursor-pointer" onClick={() => setPlaying(1)}>
                                     <img src={videos.thumbnail} width={"100%"} alt="Video Thumbnail" className="max-w-full h-full object-cover " />
@@ -56,7 +57,7 @@ const Hero = () => {
                                     </div>
                                 </div>
                             ) : (
-                                <iframe className="absolute top-0 left-0 w-full h-full " src="https://www.youtube.com/embed/v02U7mvaIvk?autoplay=1&modestbranding=1&showinfo=0&controls=1&rel=0&disablekb=1" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" ></iframe>
+                                <iframe className="absolute top-0 left-0 w-full h-full " src="https://www.youtube.com/embed/vLlD6MxPGGM?autoplay=1&modestbranding=1&showinfo=0&controls=1&rel=0&disablekb=1" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" ></iframe>
                             )}
                         </div>
                     </div>

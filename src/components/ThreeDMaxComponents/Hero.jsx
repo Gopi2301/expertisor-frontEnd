@@ -1,6 +1,6 @@
 import React from 'react'
 import { pages } from '../../constants/pages'
-import StartButton from '../AffilateComponents/StartButton'
+import StartButton from '../StartButton'
 import Download from './Download'
 import { assets } from '../../assets/assets'
 
@@ -24,14 +24,15 @@ const Hero = () => {
             <p className='mt-3 md:mt-5 font-inter font-normal text-[14px] sm:text-[20px] leading-tight tracking-[0%] text-center text-[#DBDBDB]'>{pages.ThreeDMax.hero_section.para}</p>
           </div>
 
-          <div className='sm:flex-row flex flex-col   justify-center gap-3'>
+          <div className='sm:flex-row flex flex-col   justify-center gap-3 w-full'>
             <StartButton />
+
             <Download />
           </div>
 
 
 
-          <div className="flex justify-center gap-2 flex-wrap mt-4">
+          <div className="flex justify-center sm:gap-2 flex-wrap mt-4">
             {pages.ThreeDMax.hero_section.features.map((data, i) => (
               <div key={i} className="flex items-center gap-2 p-2">
                 <img src={data.i} alt="" />

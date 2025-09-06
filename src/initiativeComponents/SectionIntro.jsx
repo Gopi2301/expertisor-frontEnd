@@ -1,5 +1,4 @@
 import React from 'react'
-import JoinNowButton from '../components/JoinNowButton';
 import '../../src/init.css'
 import { useState, useEffect } from 'react'
 import enroll from "../assets/enroll.png"
@@ -9,7 +8,7 @@ import download from "../assets/download.png"
 import embed from "../assets/embed.png"
 import deegre from "../assets/deegre.png"
 // import { redirectToCourse } from "../utils/navigation"
-
+// import { useUtm } from '../hooks/useUtm'
 
 const SectionIntro = ({ urlParams = {} }) => {
     const videos = {
@@ -19,6 +18,7 @@ const SectionIntro = ({ urlParams = {} }) => {
     };
 
     const [playing, setPlaying] = useState(false);
+    // const { withUtm } = useUtm();
 
 
     return (
@@ -54,14 +54,31 @@ const SectionIntro = ({ urlParams = {} }) => {
                         <div className=' hidden sm:flex justify-center gap-4 mt-8 mb-10 lg:mb-14'>
 
                             
-                            <div className='flex justify-center cursor-pointer'>
-                                <JoinNowButton className='flex justify-center items-center  w-[171px] h-[56px] rounded-[8px]  bg-[radial-gradient(99.88%_99.88%_at_53.29%_100.71%,_#6D6100_0%,_#000000_100%)] border border-[#B6AC00]'>
-                                    <div className="flex gap-3 items-center">
-                                        <span className='font-inter font-semibold text-[16px] text-[#FFF201] leading-[100%] tracking-[0%] align-middle'>Join Now</span>
-                                        <img src={right_arrow} alt="" />
+                            <a 
+                              href={
+                                (() => {
+                                  const url = new URL('https://learn.expertisoracademy.in/courses/MasterTech-Creator-Mentorship-Program-67ec2a9a57589948c89aa275/');
+                                  if (urlParams) {
+                                    Object.entries(urlParams).forEach(([key, value]) => {
+                                      if (value) url.searchParams.set(key, value);
+                                    });
+                                  }
+                                  return url.toString();
+                                })()
+                              } 
+                              target="_blank" 
+                              rel="noopener noreferrer" 
+                              className="cursor-pointer"
+                            >
+                                <div className='flex justify-center cursor-pointer'>
+                                    <div className='flex justify-center items-center  w-[171px] h-[56px] rounded-[8px]  bg-[radial-gradient(99.88%_99.88%_at_53.29%_100.71%,_#6D6100_0%,_#000000_100%)] border border-[#B6AC00]'>
+                                        <div className="flex gap-3 items-center">
+                                            <button  className='font-inter font-semibold text-[16px] text-[#FFF201] leading-[100%] tracking-[0%] align-middle'>Join Now</button>
+                                            <img src={right_arrow} alt="" />
+                                        </div>
                                     </div>
-                                </JoinNowButton>
-                            </div>
+                                </div>
+                            </a>
 
 
 
@@ -101,14 +118,26 @@ const SectionIntro = ({ urlParams = {} }) => {
 
                     <div className=' block sm:hidden justify-center gap-4 mt-12 '>
 
-                        <div className='flex justify-center cursor-pointer'>
-                            <JoinNowButton className='flex justify-center items-center  w-[335px] h-[48px] rounded-[8px]  bg-[radial-gradient(99.88%_99.88%_at_53.29%_100.71%,_#6D6100_0%,_#000000_100%)] border border-[#B6AC00]'>
-                                <div className="flex gap-3 items-center">
-                                    <span className='font-inter font-semibold text-[14px] text-[#FFF201] leading-[100%] tracking-[0%] align-middle'>Join Now</span>
-                                    <img src={right_arrow} alt="" />
+                        <a href={
+                            (() => {
+                              const url = new URL('https://learn.expertisoracademy.in/courses/MasterTech-Creator-Mentorship-Program-67ec2a9a57589948c89aa275/');
+                              if (urlParams) {
+                                Object.entries(urlParams).forEach(([key, value]) => {
+                                  if (value) url.searchParams.set(key, value);
+                                });
+                              }
+                              return url.toString();
+                            })()
+                          } className="cursor-pointer">
+                            <div className='flex justify-center cursor-pointer'>
+                                <div className='flex justify-center items-center  w-[335px] h-[48px] rounded-[8px]  bg-[radial-gradient(99.88%_99.88%_at_53.29%_100.71%,_#6D6100_0%,_#000000_100%)] border border-[#B6AC00]'>
+                                    <div className="flex gap-3 items-center">
+                                        <button className='font-inter font-semibold text-[14px] text-[#FFF201] leading-[100%] tracking-[0%] align-middle'>Join Now</button>
+                                        <img src={right_arrow} alt="" />
+                                    </div>
                                 </div>
-                            </JoinNowButton>
-                        </div>
+                            </div>
+                        </a>
 
 
 

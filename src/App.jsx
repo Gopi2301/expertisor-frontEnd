@@ -12,6 +12,7 @@ import "@fontsource/inter";
 import Header from './components/Header';
 import Footer from './components/Footer';
 import LoginModal from './components/HomeComponents/LoginModal';
+import UtmHandler from './components/UtmHandler';
 
 // Import page components.
 import Home from './pages/Home';
@@ -31,8 +32,10 @@ import TermsAndServices from './pages/TermsAndServices';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import RefundAndCertificationPolicy from './pages/RefundAndCertificationPolicy';
 import AmazonCourse from './pages/AmazonCourse';
-import { getUtmParams, storeUtmParams } from './utils/utmUtils';
-
+import WhatsAppButton from './components/WhatsAppButton';
+import BecomeMentor from './pages/BecomeMentor';
+import WhyLearnAffiliate from './pages/WhyLearnAffiliate';
+// import UtmHandler from './components/UtmHandler';
 
 
 /**
@@ -42,19 +45,30 @@ import { getUtmParams, storeUtmParams } from './utils/utmUtils';
 const App = () => {
   // --- 2. Hooks and State Management ---
 
-  useEffect(() => {
-    const utmParams = getUtmParams();
-    if (Object.keys(utmParams).length > 0) {
-      storeUtmParams(utmParams);
-    }
-  }, []);
-
   // `useLocation` hook from React Router gives us access to the current URL location object.
   const location = useLocation();
   // An array of routes where the standard Header and Footer should be hidden.
   const layoutHiddenRoutes = ['/techbundle', '/auth/success'];
   // A boolean to determine if the current route should hide the layout.
   const isLayoutHidden = layoutHiddenRoutes.includes(location.pathname);
+
+// scrll to top
+    useEffect(() => {
+    // prevent the browser from restoring the old scroll position
+    if ('scrollRestoration' in window.history) {
+      window.history.scrollRestoration = 'manual';
+    }
+
+    // ensure it runs after the route content is rendered
+    const id = requestAnimationFrame(() => {
+      window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+      // extra guards for some browsers
+      document.documentElement.scrollTop = 0;
+      document.body.scrollTop = 0;
+    });
+
+    return () => cancelAnimationFrame(id);
+  }, [location.pathname]);
 
   // `useState` to control the visibility of the Login Modal.
   const [showLoginModal, setShowLoginModal] = useState(false);
@@ -64,9 +78,26 @@ const App = () => {
   const handleOpenLoginModal = useCallback(() => setShowLoginModal(true), []);
   const handleCloseLoginModal = useCallback(() => setShowLoginModal(false), []);
 
+  // Function to handle navigation with UTM parameters
+  const navigateWithUtm = (to) => {
+    const { getPreservedUtmParams } = require('./utils/urlUtils');
+    const urlWithUtm = getPreservedUtmParams();
 
+    if (Object.keys(urlWithUtm).length > 0) {
+      const url = new URL(to, window.location.origin);
+      Object.entries(urlWithUtm).forEach(([key, value]) => {
+        url.searchParams.set(key, value);
+      });
+      window.location.href = url.toString();
+      return true;
+    }
+    return false;
+  };
 
- 
+  // Make navigateWithUtm available globally for programmatic navigation
+  if (typeof window !== 'undefined') {
+    window.navigateWithUtm = navigateWithUtm;
+  }
 
   // --- 3. JSX Render with Layout Fix ---
 
@@ -74,56 +105,64 @@ const App = () => {
     // ✅ THIS IS THE ROOT LAYOUT FIX:
     // `min-h-screen`: Ensures the app's container is at least as tall as the browser viewport.
     // `flex flex-col`: Establishes a vertical flexbox layout. This is key to making `flex-grow` work.
-   
+    <UtmHandler>
+
       <div className='font-inter bg-black min-h-screen flex flex-col text-white'>
-      
-      {/* Toaster component for displaying notifications globally. */}
-      <Toaster
-        position="top-center"
-        reverseOrder={false}
-        toastOptions={{
-          style: { background: '#333', color: '#fff', border: '1px solid #555' },
-          error: { style: { background: '#EF4444', color: '#fff' } }
-        }}
-      />
 
-      {/* Conditionally render the Header unless the route is in the hidden list. */}
-      {!isLayoutHidden && <Header onLoginClick={handleOpenLoginModal} />}
+        {/* Toaster component for displaying notifications globally. */}
+        <Toaster
+          position="top-center"
+          reverseOrder={false}
+          toastOptions={{
+            style: { background: '#333', color: '#fff', border: '1px solid #555' },
+            error: { style: { background: '#EF4444', color: '#fff' } }
+          }}
+        />
 
-      {/* The <main> element wraps the page content. */}
-      {/* ✅ `flex-grow`: This crucial class tells the main content area to expand and
+        {/* Conditionally render the Header unless the route is in the hidden list. */}
+        {!isLayoutHidden && <Header onLoginClick={handleOpenLoginModal} />}
+
+        {/* The <main> element wraps the page content. */}
+        {/* ✅ `flex-grow`: This crucial class tells the main content area to expand and
           take up all available free space, pushing the Footer to the bottom of the screen. */}
-      {/* The margin-top (`mt-20`) creates space for the fixed header. */}
-      <main className={`flex-grow ${!isLayoutHidden ? 'mt-20 sm:mt-20' : ''}`}>
-        
-        {/* React Router's <Routes> component manages all the page routes. */}
-        <Routes>
-          <Route path='/' element={<Home />} />
-          <Route path='/courses' element={<Courses />} />
-          <Route path='/testimonials' element={<Testimonials />} />
-          {/* Nested routes for the Course details page. */}
-          <Route path='/course/:id' element={<Course />}>
-            <Route index element={<Videos />} /> 
-            <Route path='review' element={<StudRev />} />
-          </Route>
-          <Route path='/mentors' element={<Mentors />} />
-          <Route path='/techbundle' element={<Initiative />} />
-          <Route path='/auth/success' element={<AuthSuccess />} />
-          <Route path='/affilate' element={<AffilateMarketing/>} />
-          <Route path='/threeDMax' element={<ThreeDMax/>} />
-          <Route path='/termsandservices' element={<TermsAndServices/>} />
-          <Route path='/privacypolicy' element={<PrivacyPolicy/>} />
-          <Route path='/RefundAndCertificationPolicy' element={<RefundAndCertificationPolicy/>} />
-          <Route path='/AmazonCourse' element={<AmazonCourse/>}/>
-        </Routes>
-      </main>
+        {/* The margin-top (`mt-20`) creates space for the fixed header. */}
+        <main className={`flex-grow ${!isLayoutHidden ? 'mt-20 sm:mt-20' : ''}`}>
+          <Routes>
+            <Route path='/' element={<Home />} />
+            <Route path='/courses' element={<Courses />} />
+            <Route path='/testimonials' element={<Testimonials />} />
+            <Route path='/course/:id' element={<Course />}>
+              <Route index element={<Videos />} />
+              <Route path='review' element={<StudRev />} />
+            </Route>
+            <Route path='/mentors' element={<Mentors />} />
+            <Route path='/techbundle' element={<Initiative />} />
+            <Route path='/auth/success' element={<AuthSuccess />} />
+            <Route path='/reels-affiliate-marketing-tamil' element={<AffilateMarketing />} />
+            <Route path='/threeDMax' element={<ThreeDMax />} />
+            <Route path='/termsandservices' element={<TermsAndServices />} />
+            <Route path='/privacypolicy' element={<PrivacyPolicy />} />
+            <Route path='/RefundAndCertificationPolicy' element={<RefundAndCertificationPolicy />} />
+            <Route path='/AmazonCourse' element={<AmazonCourse />} />
+            <Route path='/becomeMentor' element={<BecomeMentor />} />
+            <Route path='/whylearnaffilate' element={<WhyLearnAffiliate />} />
+          </Routes>
+        </main>
 
-      {/* Conditionally render the Footer. It will be at the bottom because <main> grew to fill the space. */}
-      {!isLayoutHidden && <Footer />}
-      
-      {/* Conditionally render the Login Modal based on the `showLoginModal` state. */}
-      {showLoginModal && <LoginModal onClose={handleCloseLoginModal} />}
-    </div>
+
+
+        {/* Conditionally render the Footer. It will be at the bottom because <main> grew to fill the space. */}
+        {!isLayoutHidden && <Footer />}
+
+        {/* Conditionally render the Login Modal based on the `showLoginModal` state. */}
+        {showLoginModal && <LoginModal onClose={handleCloseLoginModal} />}
+
+        <div className='fixed bottom-24 lg:bottom-32 right-6 md:right-10 z-10 hidden sm:block'>
+          <WhatsAppButton />
+        </div>
+
+      </div>
+    </UtmHandler>
   );
 };
 

@@ -25,7 +25,7 @@ const VideoListLayout = ({ students_say }) => {
 
     return (
         <div>
-            <div className='pt-14 sm:pt-16 md:pt-20 lg:pt-24 px-5 sm:px-14 lg:px-20  '>
+            <div className='pt-24 md:pt-[120px] lg:pt-24 px-5 sm:px-14 lg:px-20  '>
 
                 {/* title and para */}
                 <Heading head={students_say.title} p1={students_say.p1} p2={students_say.p2} highlights={students_say.highlights}/>

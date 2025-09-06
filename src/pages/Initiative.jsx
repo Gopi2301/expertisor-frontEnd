@@ -1,9 +1,9 @@
 import "../../src/init.css";
 import "../../src/index.css";
 import "@fontsource/inter";
-import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick.css";  
 import "slick-carousel/slick/slick-theme.css";
-import SectionIntro from '../../src/initiativeComponents/SectionIntro';
+import SectionIntro from '../../src/initiativeComponents/SectionIntro'
 import Section2 from '../../src/initiativeComponents/Section2';
 import Section3 from '../../src/initiativeComponents/Section3';
 import FullStack from '../../src/initiativeComponents/FullStack';
@@ -15,23 +15,29 @@ import Aboutus from '../../src/initiativeComponents/Aboutus';
 import StudReview from '../../src/initiativeComponents/StudReview';
 import { useSearchParams } from 'react-router-dom';
 import { useEffect } from 'react';
+import { getPreservedUtmParams } from '../utils/urlUtils';
 import Footer from '../../src/initiativeComponents/Footer';
 
 function Initiative() {
   console.log("Initiative page load");
   const [searchParams] = useSearchParams();
 
-  // FIX: Define 'allParams' here so the entire component, including the return statement, can access it.
-  const allParams = Object.fromEntries([...searchParams]);
-
-  // This useEffect can now be used just for logging when the params change.
+  // Log UTM parameters for debugging
   useEffect(() => {
-    console.log('URL Parameters:', allParams);
-  }, [allParams]); // Dependency changed to allParams for correctness
+    const utmParams = getPreservedUtmParams();
+    console.log('UTM Parameters:', utmParams);
+    
+    // Log URL parameters
+    const params = Object.fromEntries([...searchParams]);
+    console.log('URL Parameters:', params);
+  }, [searchParams]);
 
+  // Combine URL params with preserved UTM params
+  const urlParams = Object.fromEntries([...searchParams]);
+  const utmParams = getPreservedUtmParams();
+  const allParams = { ...urlParams, ...utmParams };
   return (
     <div>
-      {/* Now the 'allParams' variable exists and can be passed as a prop */}
       <SectionIntro urlParams={allParams} />
       <Section2 urlParams={allParams} />
       <FullStack urlParams={allParams} />
@@ -44,7 +50,7 @@ function Initiative() {
       <Aboutus urlParams={allParams} />
       <Footer urlParams={allParams} />
       {/* <Whatsapp urlParams={allParams} /> */}
-    </div>
+    </div>  
   );
 }
 

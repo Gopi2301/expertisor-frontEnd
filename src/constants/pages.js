@@ -1,5 +1,6 @@
 import { assets } from "../assets/assets"
 
+
 export const pages = {
     home_page: {
         students_say_video: {
@@ -114,9 +115,9 @@ export const pages = {
         mentor_section: {
             ment_img: assets.ment,
             ment_detail: {
-                name: "Sridhar",
+                name: "Sridhar S",
                 logo: assets.ins_ex_logo,
-                domain: "(Digital creator, Affiliate Marketing Coach)",
+                domain: "(Content Creator, Affiliate Marketing Coach)",
                 course_detail: [
                     {
                         i: assets.star_outline,
@@ -135,8 +136,8 @@ export const pages = {
                     { logo: assets.insta, name: 'Instagram', link_i: assets.link_icon, link: "https://www.instagram.com" },
                     { logo: assets.youtube, name: 'YouTube', link_i: assets.link_icon, link: "https://www.youtube.com" },
                 ],
-                desc1: "A college broken kid with unstable internet and a passion for tech education at the age of 21, I founded Expertisor Academy to transform traditional education making it core, accessible, and fun to learn directly from top tech creator mentors.",
-                desc2: "I’ve Been Exactly Where You Are. A few years ago, I was working in a corporate job with",
+                desc1: "Back in 2019 I started searching “How to earn money online.” I launched a YouTube channel with big dreams. But reality hit hard as monetization was inconsistent and after 5 years of trying nothing worked out. I didn’t give up. I jumped into affiliate marketing and my first earning was just ₹150. Honestly I quit. It felt impossible.",
+                desc2: "After years of trial and error I looked back and analyzed every mistake I had made. That’s when I discovered a system that finally worked, something I now call Reels Affiliate Marketing. I’ve Been Exactly Where You Are. A few years ago, I was working in a corporate job with",
                 pathway: [
                     {
                         bg: "#1C1C1C",
@@ -160,21 +161,21 @@ export const pages = {
             ment_info: [
                 {
                     head: "students trained",
-                    num: "1000+",
+                    num: "4862+",
                     i: assets.hat
                 },
                 {
                     head: "Earned in affiliate commissions",
-                    num: "₹ 10,00,000+",
+                    num: "₹ 5,00,000+",
                 },
                 {
                     head: "Followers on Instagram",
-                    num: "225K +",
+                    num: "232K +",
                     i: assets.per
                 },
                 {
                     head: "Average reviews ",
-                    num: "4.5",
+                    num: "4.8",
                     i: assets.kid_stars
                 },
             ],
@@ -218,7 +219,7 @@ export const pages = {
             ],
             mission: {
                 head: "My Mission",
-                para: "I created this course to help everyday people students, working professionals, parents to build real income online, the honest way.",
+                para: "To make online income accessible to everyone. Whether you are a student dreaming of freedom, a working professional looking for extra income, or a parent wanting financial stability, I want to help you earn in a proven and honest way.",
                 rocket_i: assets.rocket_i,
                 rocket_bg: assets.rocket_launch
             }
@@ -230,11 +231,11 @@ export const pages = {
             p1: "Hear from Our Students: Turning Aspirations into Technological",
             p2: "Breakthroughs for Everyone.",
             videos: [
-                { id: 1, title: 'Student Highlights: Their Journey with Us', subtitle: 'Daniel Dong, Java Developer', thumbnail: 'https://img.youtube.com/vi/vLlD6MxPGGM/hqdefault.jpg', youtubeId: 'vLlD6MxPGGM' },
-                { id: 2, title: 'From Confused to Clear: Clarity Through Mentorship🤝', subtitle: 'Student, Degree', thumbnail: 'https://img.youtube.com/vi/yjN8BcnCShM/hqdefault.jpg', youtubeId: 'yjN8BcnCShM' },
-                { id: 3, title: 'No Placement Scams ❌ Value is Our Big Promise ❤', subtitle: 'Student, Degree', thumbnail: 'https://img.youtube.com/vi/0byxBZjb7DA/hqdefault.jpg', youtubeId: '0byxBZjb7DA' },
-                { id: 4, title: 'No IT Background? No Worry 🤍 | Real Wins from Non-IT Students ', subtitle: 'Student, Degree', thumbnail: 'https://img.youtube.com/vi/olgqBQ1cNuk/hqdefault.jpg', youtubeId: 'olgqBQ1cNuk' },
-                { id: 5, title: 'We’re Affordable 💎 But Never Cheap in Value 🤍', subtitle: 'Daniel Dong, Java Developer', thumbnail: 'https://img.youtube.com/vi/_AFxkykDCzo/hqdefault.jpg', youtubeId: '_AFxkykDCzo' },
+
+                { id: 1, title: 'From Confused to Clear: Clarity Through Mentorship🤝', subtitle: 'Student, Degree', thumbnail: 'https://img.youtube.com/vi/yjN8BcnCShM/hqdefault.jpg', youtubeId: 'yjN8BcnCShM' },
+                { id: 2, title: 'No Placement Scams ❌ Value is Our Big Promise ❤', subtitle: 'Student, Degree', thumbnail: 'https://img.youtube.com/vi/0byxBZjb7DA/hqdefault.jpg', youtubeId: '0byxBZjb7DA' },
+                { id: 3, title: 'No IT Background? No Worry 🤍 | Real Wins from Non-IT Students ', subtitle: 'Student, Degree', thumbnail: 'https://img.youtube.com/vi/olgqBQ1cNuk/hqdefault.jpg', youtubeId: 'olgqBQ1cNuk' },
+                { id: 4, title: 'We’re Affordable 💎 But Never Cheap in Value 🤍', subtitle: 'Daniel Dong, Java Developer', thumbnail: 'https://img.youtube.com/vi/_AFxkykDCzo/hqdefault.jpg', youtubeId: '_AFxkykDCzo' },
 
             ],
         },
@@ -242,86 +243,231 @@ export const pages = {
             head: "Are you ready to earn passive income?",
             highlights: ["passive", "income?"],
             card: {
-                price: "₹ 8000",
-                original_price: "₹ 10,000",
-                name: "Affiliate Marketing course withSridhar",
+                price: "₹1999",
+                original_price: "₹3,770",
+                name: "Reels Affiliate Marketing course with Sridhar",
                 token_img: assets.token,
                 time: assets.time,
-                coupon_code: "FIRSTBUY100",
-                discount_percent: "20%",
-                expires_in: "5 days 10 hours 5 minutes"
+                coupon_code: "EARN10X",
+                discount_percent: "47%",
+                expires_in: "2 days"
             },
             what_you_get: {
                 head: "What you'll get",
                 tick_img: assets.verified,
                 benefit: [
                     "Earn passive income every month",
-                    "Obtain your completion certificate.",
-                    "Enjoy lifetime access to all course resources.",
-                    "Get ongoing support from your mentor",
-                    "24*7 customer support service",
-                    "Say goodbye to the 9 to 5 corporate job and late night works",
-                    "Acquire valuable skills that will benefit you for life.",
+                    "Mentor connect every month through live sessions",
+                    "24/7 dedicated support",
+                    "Proven system for earning",
+                    "Step-by-step beginner-friendly journey",
+                    "Lifetime access to all lessons & updates",
+                    "Community & peer support",
                 ]
             }
         },
+        //     {
+        //         price: "₹30,000",
+        //         duration: "Affiliate Income/Month",
+        //         review: "These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way. These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.",
+        //         money_sym: assets.money_sym,
+        //         name: 'Alex Johnson',
+        //         box_ex: assets.box_ex,
+        //     },
+        //     {
+        //         price: "₹5000",
+        //         duration: "Affiliate Income/Month",
+        //         review: "These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way. These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.",
+        //         money_sym: assets.money_sym,
+        //         name: 'Maria Smith',
+        //         box_ex: assets.box_ex,
+        //     },
+        //     {
+        //         price: "₹150",
+        //         duration: "Affiliate Income/Month",
+        //         review: "These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way. These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.",
+        //         money_sym: assets.money_sym,
+        //         name: 'David Lee',
+        //         box_ex: assets.box_ex,
+        //     },
+        //     {
+        //         price: "₹30,000",
+        //         duration: "Affiliate Income/Month",
+        //         review: "These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way. These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.",
+        //         money_sym: assets.money_sym,
+        //         name: 'Alex Johnson',
+        //         box_ex: assets.box_ex,
+        //     },
+        //     {
+        //         price: "₹5000",
+        //         duration: "Affiliate Income/Month",
+        //         review: "These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way. These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.",
+        //         money_sym: assets.money_sym,
+        //         name: 'Maria Smith',
+        //         box_ex: assets.box_ex,
+        //     },
+        //     {
+        //         price: "₹150",
+        //         duration: "Affiliate Income/Month",
+        //         review: "These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way. These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.",
+        //         money_sym: assets.money_sym,
+        //         name: 'David Lee',
+        //         box_ex: assets.box_ex,
+        //     },
+        // ],
         affiliate_review: [
             {
-                price: "₹30,000",
+                price: "₹9,060",
                 duration: "Affiliate Income/Month",
-                review: "These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way. These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.",
+                review:
+                    "Affiliate start pannumbodhu naanum romba confuse ah irundhen. Step by step follow pannadhunaala ippove ₹15,000 earn panren. This is like a side job ku perfect.",
                 money_sym: assets.money_sym,
-                name: 'Alex Johnson',
+                name: "Manoj Kumar",
                 box_ex: assets.box_ex,
             },
             {
-                price: "₹5000",
+                price: "₹5,000",
                 duration: "Affiliate Income/Month",
-                review: "These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way. These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.",
+                review:
+                    "Na full-time job kooda busy ah irundhen… but night 1 hour spare panni pannadhula ₹5,000 extra earn panniten. Side income thaan, but romba useful ah irukku.",
                 money_sym: assets.money_sym,
-                name: 'Maria Smith',
+                name: "Divya S",
                 box_ex: assets.box_ex,
             },
             {
-                price: "₹150",
+                price: "₹15,000",
                 duration: "Affiliate Income/Month",
-                review: "These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way. These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.",
+                review:
+                    "Na inga oru big influencer illa… just normal person. Proper guidance follow pannadhunaala monthly ₹15,000 earn pannuren. Ithula life change panra scope irukku.",
                 money_sym: assets.money_sym,
-                name: 'David Lee',
+                name: "Manoj Kumar",
                 box_ex: assets.box_ex,
             },
             {
-                price: "₹30,000",
+                price: "₹1,200",
                 duration: "Affiliate Income/Month",
-                review: "These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way. These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.",
+                review:
+                    "I just wanted to test if affiliate marketing actually works. Even with very little time, I made my first ₹1,200. That’s proof enough that it works when you do it step by step. Small start, big future!",
                 money_sym: assets.money_sym,
-                name: 'Alex Johnson',
+                name: "Karthik R",
                 box_ex: assets.box_ex,
             },
             {
-                price: "₹5000",
+                price: "₹65,000",
                 duration: "Affiliate Income/Month",
-                review: "These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way. These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.",
+                review:
+                    "I started just like everyone else — unsure if this would actually work. With consistency and the right system, I scaled up to ₹65,000 a month. No fancy skills, just step-by-step learning. Now, it feels like financial freedom is real!",
                 money_sym: assets.money_sym,
-                name: 'Maria Smith',
+                name: "Sneha",
                 box_ex: assets.box_ex,
             },
             {
-                price: "₹150",
+                price: "₹5,000",
                 duration: "Affiliate Income/Month",
-                review: "These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way. These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.These aren’t influencers. They’re students, parents, full-time workers just like you who decided to try affiliate marketing the right way.",
+                review:
+                    "Na night time work panninen, weekends la konjam extra focus kuduthen… result ₹5,000/month income. Family expenses ku romba support ah irukku.",
                 money_sym: assets.money_sym,
-                name: 'David Lee',
+                name: "Divya S",
+                box_ex: assets.box_ex,
+            },
+            {
+                price: "₹9,060",
+                duration: "Affiliate Income/Month",
+                review:
+                    "Affiliate start pannumbodhu naanum romba confuse ah irundhen. Step by step follow pannadhunaala ippove ₹15,000 earn panren. This is like a side job ku perfect.",
+                money_sym: assets.money_sym,
+                name: "Manoj Kumar",
+                box_ex: assets.box_ex,
+            },
+            {
+                price: "₹5,000",
+                duration: "Affiliate Income/Month",
+                review:
+                    "Na full-time job kooda busy ah irundhen… but night 1 hour spare panni pannadhula ₹5,000 extra earn panniten. Side income thaan, but romba useful ah irukku.",
+                money_sym: assets.money_sym,
+                name: "Divya S",
+                box_ex: assets.box_ex,
+            },
+            {
+                price: "₹15,000",
+                duration: "Affiliate Income/Month",
+                review:
+                    "Na inga oru big influencer illa… just normal person. Proper guidance follow pannadhunaala monthly ₹15,000 earn pannuren. Ithula life change panra scope irukku.",
+                money_sym: assets.money_sym,
+                name: "Manoj Kumar",
+                box_ex: assets.box_ex,
+            },
+            {
+                price: "₹1,200",
+                duration: "Affiliate Income/Month",
+                review:
+                    "I just wanted to test if affiliate marketing actually works. Even with very little time, I made my first ₹1,200. That’s proof enough that it works when you do it step by step. Small start, big future!",
+                money_sym: assets.money_sym,
+                name: "Karthik R",
+                box_ex: assets.box_ex,
+            },
+            {
+                price: "₹65,000",
+                duration: "Affiliate Income/Month",
+                review:
+                    "I started just like everyone else — unsure if this would actually work. With consistency and the right system, I scaled up to ₹65,000 a month. No fancy skills, just step-by-step learning. Now, it feels like financial freedom is real!",
+                money_sym: assets.money_sym,
+                name: "Sneha",
+                box_ex: assets.box_ex,
+            },
+            {
+                price: "₹5,000",
+                duration: "Affiliate Income/Month",
+                review:
+                    "Na night time work panninen, weekends la konjam extra focus kuduthen… result ₹5,000/month income. Family expenses ku romba support ah irukku.",
+                money_sym: assets.money_sym,
+                name: "Divya S",
                 box_ex: assets.box_ex,
             },
         ],
+        lessons_comp: {
+            head: "What You'll Learn Inside the Course",
+            highlights: ["Learn"],
+            p1: "This isn’t just theory. It’s a full roadmap to build and grow your",
+            p2: "affiliate income from scratch.",
+            video_id: "WnzBvJYnzC0",
+            video_thumbnail: assets.affilate_video
+        },
         FAQ: [
-            { question: "How can I join the 1-Year Program?", answer: "Click the 'Join Now' button, complete your payment, and you'll receive an email with all the program details, including access to videos, the app, website, and community links." },
-            { question: "Can I ask questions?", answer: "Absolutely! You can ask your doubts anytime. Our top creators and mentors are here to support you and provide personalized career guidance" },
-            { question: "Why are you charging only ₹700?", answer: "Great question! Similar programs in the market charge 20K to ₹1L with unrealistic promises of 100% job placement. We aim to make quality tech education accessible to everyone. For ₹700, you'll get: 24/7 course access on our app and website. Career guidance from experts. The best value you've ever experienced in tech learning" },
-            { question: "Are these courses recorded?", answer: "Yes, all courses are recorded so you can watch them anytime, anywhere. Plus, you'll get 24/7 support and live career guidance to help you land your dream job." },
-            { question: "Will I get a certificate?", answer: "Yes! Upon completion, you'll receive an industry-standard, Linkedin-shareable certificate for courses, hackathons, workshops, and tech meetups." },
+            {
+                question: "I’m a complete beginner. Can I really do this without any experience?",
+                answer: "Yes! This course is designed for beginners who’ve never done affiliate marketing before. We start from scratch explaining what affiliate marketing is, how it works, and then guide you step by step until you start generating income."
+            },
+            {
+                question: "Is this like a 'get-rich-quick' scheme?",
+                answer: "No. Affiliate marketing is a real business model. It requires effort, learning, and consistency. The good part is you don’t need to create products, handle shipping, or customer support — just promote and earn commission."
+            },
+            {
+                question: "Do I need to invest money apart from the course fee?",
+                answer: "Not necessarily. You can start free using organic methods (social media, content). But if you want faster results, investing in paid ads can help. We’ll teach both free and paid methods."
+            },
+            {
+                question: "What if I don’t have a big social media following?",
+                answer: "No problem! You don’t need thousands of followers to start. We’ll show you strategies to attract the right audience and convert them, even if you start from zero."
+            },
+            {
+                question: "How soon can I start earning after joining?",
+                answer: "It depends on your effort. Many students start seeing their first income within 30–60 days if they apply the methods consistently."
+            },
+            {
+                question: "What if I have zero knowledge about marketing or sales?",
+                answer: "No worries. We teach you everything step by step — even if you’ve never done sales or marketing before."
+            }
         ],
+
+        OfferBanner: {
+            title: "Reels Affiliate Marketing",
+            coupen_code: "EARN10X",
+            discount_percent: 47,
+            no_days: 3,
+            joinNow_link: "https://learn.expertisoracademy.in/courses/reels-affiliate-marketing-tamil-68b804b2464e234534dd98b9",
+            broucher_path: "/Reels-Affiliate-Marketing-Mastery-Program-Tamil.pdf",
+        }
 
 
 
@@ -540,10 +686,11 @@ export const pages = {
             highlights: ["Ready", "3D", "universe"],
             p1: "Get ready to explore the vast 3D universe! Unleash your creativity and start your",
             p2: "adventure. Don’t forget to use the coupon before it expires!",
+            bg: assets.TD_income_bg,
             card: {
-                price: "₹ 8000",
+                price: "₹ 4000",
                 original_price: "₹ 10,000",
-                name: "Affiliate Marketing course withSridhar",
+                name: "Learn 3DS Max:From Basics to Advanced Techniques",
                 token_img: assets.token,
                 time: assets.time,
                 coupon_code: "FIRSTBUY100",
@@ -554,13 +701,13 @@ export const pages = {
                 head: "What you'll get",
                 tick_img: assets.verified,
                 benefit: [
-                    "Earn passive income every month",
+                    "Master essential and advanced techniques for any situation.",
                     "Obtain your completion certificate.",
                     "Enjoy lifetime access to all course resources.",
                     "Get ongoing support from your mentor",
                     "24*7 customer support service",
-                    "Say goodbye to the 9 to 5 corporate job and late night works",
-                    "Acquire valuable skills that will benefit you for life.",
+                    "Boosts career prospects and creativity.",
+                    "Enhances skills in 3D modeling, animation, and rendering.",
                 ]
             }
         },
@@ -571,8 +718,42 @@ export const pages = {
             { question: "Are these courses recorded?", answer: "Yes, all courses are recorded so you can watch them anytime, anywhere. Plus, you'll get 24/7 support and live career guidance to help you land your dream job." },
             { question: "Will I get a certificate?", answer: "Yes! Upon completion, you'll receive an industry-standard, Linkedin-shareable certificate for courses, hackathons, workshops, and tech meetups." },
         ],
+        OfferBanner: {
+            title: "Learn 3DS Max: Basics to Advanced",
+            coupen_code: "FIRSTBUY100",
+            discount_percent: 20,
+            no_days: 1,
+            joinNow_link: "",
+            d_broucher: ""
+        }
     },
     Amazon_page: {
+        hero_section: {
+            icon: {
+                highlight: 'Skyrocketed',
+                para: "' my sales with the expert guidance from this program!'",
+            },
+            para: "Learn step by step on how to find, list, and sell products on Amazon with optimized ads to scale your success.",
+            features: [
+                {
+                    i: assets.Headset,
+                    para: "Lifetime support",
+                },
+                {
+                    i: assets.lockSimple,
+                    para: "Private community",
+                },
+                {
+                    i: assets.fileText,
+                    para: "Ready to use Templates & Tools",
+                },
+                {
+                    i: assets.stud_icon,
+                    para: "10K+ Happy students",
+                },
+
+            ]
+        },
         feeling_stuck: {
             head: "Feeling Stuck? These Are the Common Problems Most Sellers Face",
             highlights: ["Feeling", "Stuck?"],
@@ -756,6 +937,7 @@ export const pages = {
             highlights: ["Sellers", "Trust"],
             p1: "Join hundreds of new and experienced sellers who’ve used this step by step course to fix their ads, price their",
             p2: "products smartly, and scale their Amazon business with confidence.",
+            bg: assets.am_bg,
             card: {
                 price: "₹ 8000",
                 original_price: "₹ 10,000",
@@ -787,58 +969,246 @@ export const pages = {
             { question: "Are these courses recorded?", answer: "Yes, all courses are recorded so you can watch them anytime, anywhere. Plus, you'll get 24/7 support and live career guidance to help you land your dream job." },
             { question: "Will I get a certificate?", answer: "Yes! Upon completion, you'll receive an industry-standard, Linkedin-shareable certificate for courses, hackathons, workshops, and tech meetups." },
         ],
-        lessons_comp: {
-            head:"What You'll Learn Inside the Course",
-            highlights:["Learn"],
-            p1:"This isn’t just theory. It’s a full roadmap to build and grow your",
-            p2:"affiliate income from scratch.",
-            lessons: [
+        OfferBanner: {
+            title: "Reels Affiliate Marketing",
+            coupen_code: "FIRSTBUY100",
+            discount_percent: 20,
+            no_days: 1,
+            joinNow_link: "",
+            d_broucher: ""
+        }
+    },
+    best_mentors: {
+        title: {
+            head: "Learn  from  the  Industry's Best  creator  mentors",
+            highlights: ["Learn", "creator", "mentors"],
+            p1: "Gain insights from top industry mentors to enhance your team's expertise and propel your business forward.",
+        }
+    },
+    become_mentors: {
+        hero_section: {
+            head_icons: [
                 {
-                    title: "How to Master Amazon Selling: Your Ultimate Course Guide",
-                    preview: true,
-                    videoId: "dQw4w9WgXcQ", // Replace with actual video ID
+                    img: assets.s1,
+                    det: "Technology"
                 },
                 {
-                    title: "What to Look for When Selecting Profitable Products on Amazon",
-                    preview: true,
-                    videoId: "ysz5S6PUM-U",
+                    img: assets.s2,
+                    det: "Mechanical"
                 },
                 {
-                    title: "How to Set Up Your Amazon Seller Account Like a Pro",
-                    preview: false,
-                    videoId: "abc123xyz",
+                    img: assets.s3,
+                    det: "Architecture"
                 },
                 {
-                    title: "Why Creating Product Listings That Convert is Essential for Success",
-                    preview: false,
-                    videoId: "def456ghi",
-                },
-                {
-                    title: "How to Launch Your Product and Drive Early Sales Effectively",
-                    preview: false,
-                    videoId: "ghi789jkl",
-                },
-                {
-                    title: "Mastering Amazon PPC: How to Run Campaigns Like a Pro",
-                    preview: false,
-                    videoId: "mno123pqr",
-                },
-                {
-                    title: "How to Manage Your Inventory and Orders Efficiently",
-                    preview: false,
-                    videoId: "stu456vwx",
-                },
-                {
-                    title: "Building Your Brand: How to Use A+ Content and Storefronts",
-                    preview: false,
-                    videoId: "yza789bcd",
-                },
-                {
-                    title: "How to Scale Your Amazon Business for Maximum Growth",
-                    preview: false,
-                    videoId: "efg987hij",
+                    img: assets.s4,
+                    det: "Medical"
                 },
             ],
+            para: "Guide others with the skills you’ve mastered. Create real impact and opportunity through mentorship.",
+            features: [
+                {
+                    i: assets.Headset,
+                    para: "Connect with Top Creator Mentors",
+                },
+                {
+                    i: assets.stud_icon,
+                    para: "10K+ Impacted students",
+                },
+            ]
+        },
+        needs: {
+            title: "The World Needs What You Know.",
+            highlights: ["Needs"],
+            p1: "There are students out there right now who need exactly what you know.",
+            p2: "Why keep it to yourself when you could be earning, empowering, and leaving a legacy.",
+            benefits: [
+                {
+                    icon: assets.n1,
+                    title: "Earn Money",
+                    desc: "Earn money by sharing what you already know your way",
+                },
+                {
+                    icon: assets.n2,
+                    title: "Grow Together",
+                    desc: "Help someone reach their goals with your real-life experience",
+                },
+                {
+                    icon: assets.n3,
+                    title: "Stand Out",
+                    desc: "Grow your name and get known as an expert in your field",
+                },
+                {
+                    icon: assets.n4,
+                    title: "Teach Anywhere",
+                    desc: "Mentor from anywhere, anytime 100% online with dedicated support",
+                },
+                {
+                    icon: assets.n5,
+                    title: "Inspire Others",
+                    desc: "You've learned so much why keep it to yourself?",
+                },
+            ],
+            para: "Join a community that changes the world.",
+            mentors: assets.b_ment,
+            b_mentors: assets.b_mentor_mobile,
+        },
+        key_benefits: {
+            title: "Key Benefits of joining as a mentor",
+            highlights: ["Key", "Benefits"],
+            p1: "Discover how mentoring can elevate your own career while helping others grow.",
+            joining_benefits: [
+                {
+                    icon: assets.squarelogo,
+                    title: "Build Your Personal Brand",
+                    para: "We help you position yourself as an industry expert and grow your digital presence. From platform features to content studio and more,our team works behind the scenes to build your influence and amplify your voice."
+                },
+                {
+                    icon: assets.b_money,
+                    title: "Access to Multiple Revenue Streams",
+                    para: "Monetize your knowledge via course,mentorship programs and more.Grow your brand while growing your bank."
+                },
+                {
+                    icon: assets.usersthree,
+                    title: "Team Support for You",
+                    para: "You focus on teaching we'll handle the rest. From product design, development, editing, and branding to financial reporting, our in-house team provides end-to-end backend support just like a startup founder would receive so you can focus entirely on mentoring and impact."
+                },
+            ]
+        },
+        wall_of_mentors: {
+            title: "OUR WALL OF MENTORS",
+            highlights: ["MENTORS"],
+            p1: "Creators, Educators, Changemakers. A growing community of mentors sharing knowledge",
+            p2: "with the world. Ready to guide the next generation",
+            mentors: [
+                {
+                    img: assets.ment_1,
+                    name: "Sharmilan",
+                },
+                {
+                    img: assets.ment_2,
+                    name: "Sharmilan",
+                },
+                {
+                    img: assets.ment_1,
+                    name: "Sharmilan",
+                },
+                {
+                    img: assets.ment_2,
+                    name: "Sharmilan",
+                },
+                {
+                    img: assets.ment_1,
+                    name: "Sharmilan",
+                },
+                {
+                    img: assets.ment_2,
+                    name: "Sharmilan",
+                },
+                {
+                    img: assets.ment_1,
+                    name: "Sharmilan",
+                },
+                {
+                    img: assets.ment_2,
+                    name: "Sharmilan",
+                },
+            ]
+        },
+        hear_from_mentors: {
+            title: "Hear from our mentors",
+            highlights: ["mentors"],
+            p1: "Discover how mentoring can elevate your own career while helping others grow.",
+            review: [
+                {
+                    i_comma: assets.i_comma,
+                    mentor_img: assets.i_mentor,
+                    title: "Transformative experience, I gained new insights!",
+                    desc: "The workshop exceeded my expectations; the discussions were enlightening and I left with practical tools to enhance my work. Truly grateful for this opportunity!",
+                    name: "Sathesh P C",
+                    domain: "Cloud Engineer"
+                },
+                {
+                    i_comma: assets.i_comma,
+                    mentor_img: assets.i_mentor,
+                    title: "Transformative experience, I gained new insights!",
+                    desc: "The workshop exceeded my expectations; the discussions were enlightening and I left with practical tools to enhance my work. Truly grateful for this opportunity!",
+                    name: "Sathesh P C",
+                    domain: "Cloud Engineer"
+                },
+                {
+                    i_comma: assets.i_comma,
+                    mentor_img: assets.i_mentor,
+                    title: "Transformative experience, I gained new insights!",
+                    desc: "The workshop exceeded my expectations; the discussions were enlightening and I left with practical tools to enhance my work. Truly grateful for this opportunity!",
+                    name: "Sathesh P C",
+                    domain: "Cloud Engineer"
+                },
+                {
+                    i_comma: assets.i_comma,
+                    mentor_img: assets.i_mentor,
+                    title: "Transformative experience, I gained new insights!",
+                    desc: "The workshop exceeded my expectations; the discussions were enlightening and I left with practical tools to enhance my work. Truly grateful for this opportunity!",
+                    name: "Sathesh P C",
+                    domain: "Cloud Engineer"
+                },
+                {
+                    i_comma: assets.i_comma,
+                    mentor_img: assets.i_mentor,
+                    title: "Transformative experience, I gained new insights!",
+                    desc: "The workshop exceeded my expectations; the discussions were enlightening and I left with practical tools to enhance my work. Truly grateful for this opportunity!",
+                    name: "Sathesh P C",
+                    domain: "Cloud Engineer"
+                },
+                {
+                    i_comma: assets.i_comma,
+                    mentor_img: assets.i_mentor,
+                    title: "Transformative experience, I gained new insights!",
+                    desc: "The workshop exceeded my expectations; the discussions were enlightening and I left with practical tools to enhance my work. Truly grateful for this opportunity!",
+                    name: "Sathesh P C",
+                    domain: "Cloud Engineer"
+                },
+                {
+                    i_comma: assets.i_comma,
+                    mentor_img: assets.i_mentor,
+                    title: "Transformative experience, I gained new insights!",
+                    desc: "The workshop exceeded my expectations; the discussions were enlightening and I left with practical tools to enhance my work. Truly grateful for this opportunity!",
+                    name: "Sathesh P C",
+                    domain: "Cloud Engineer"
+                },
+                {
+                    i_comma: assets.i_comma,
+                    mentor_img: assets.i_mentor,
+                    title: "Transformative experience, I gained new insights!",
+                    desc: "The workshop exceeded my expectations; the discussions were enlightening and I left with practical tools to enhance my work. Truly grateful for this opportunity!",
+                    name: "Sathesh P C",
+                    domain: "Cloud Engineer"
+                },
+                {
+                    i_comma: assets.i_comma,
+                    mentor_img: assets.i_mentor,
+                    title: "Transformative experience, I gained new insights!",
+                    desc: "The workshop exceeded my expectations; the discussions were enlightening and I left with practical tools to enhance my work. Truly grateful for this opportunity!",
+                    name: "Sathesh P C",
+                    domain: "Cloud Engineer"
+                },
+                {
+                    i_comma: assets.i_comma,
+                    mentor_img: assets.i_mentor,
+                    title: "Transformative experience, I gained new insights!",
+                    desc: "The workshop exceeded my expectations; the discussions were enlightening and I left with practical tools to enhance my work. Truly grateful for this opportunity!",
+                    name: "Sathesh P C",
+                    domain: "Cloud Engineer"
+                },
+            ]
         }
-    }
-}
+    },
+    slugs_footer: [
+        {
+            path: "reels-affiliate-marketing-tamil",
+            name: "Why are we selling an Affiliate Marketing course?",
+            link: "/whylearnaffilate",
+        },
+
+    ]
+};

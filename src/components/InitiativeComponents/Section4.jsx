@@ -1,10 +1,9 @@
 import React from 'react'
-import JoinNowButton from '../JoinNowButton';
 import career from "../../assets/career.png"
 import Guide from './Guide'
 import Infinite from './Infinite'
 import three3 from "../../assets/numbers/three3.png"
-
+// import { getUTMQueryString } from '../../../utils/utmUtils'
 
 const Section4 = (urlParams={}) => {
 
@@ -16,7 +15,7 @@ const Section4 = (urlParams={}) => {
         { value: "24/7 Career support" },
         { value: "Live Guidance" }
     ]
-    
+    // const utmQuery = getUTMQueryString();
 
 
     return (
@@ -45,11 +44,28 @@ const Section4 = (urlParams={}) => {
                             <div className='sm:flex justify-center xl:justify-start gap-4 mt-2 xl:mt-5'>
 
                                 {/* <a href={`https://learn.expertisoracademy.in/courses/MasterTech-Creator-Mentorship-Program-67ec2a9a57589948c89aa275/` } target="_blank" rel="noopener noreferrer" className="cursor-pointer"> */}
-                                <div className='flex justify-center'>
-                                    <JoinNowButton className='font-inter font-semibold text-black  text-[16px] leading-[100%] tracking-[0%] align-middle flex justify-center items-center border rounded-[4px] border-[#B6AC00] bg-[#FFF761] w-[335px] sm:w-[251px] h-[40px]'>
-                                        Join Now
-                                    </JoinNowButton>
-                                </div>
+                                <a 
+                              href={
+                                (() => {
+                                  const url = new URL('https://learn.expertisoracademy.in/courses/MasterTech-Creator-Mentorship-Program-67ec2a9a57589948c89aa275/');
+                                  if (urlParams) {
+                                    Object.entries(urlParams).forEach(([key, value]) => {
+                                      if (value) url.searchParams.set(key, value);
+                                    });
+                                  }
+                                  return url.toString();
+                                })()
+                              } 
+                              target="_blank" 
+                              rel="noopener noreferrer" 
+                              className="cursor-pointer"
+                            >
+                                    <div className='flex justify-center'>
+                                        <div className='flex justify-center items-center border rounded-[4px] border-[#B6AC00] bg-[#FFF761] w-[335px] sm:w-[251px] h-[40px]'>
+                                            <button  className='font-inter font-semibold text-black  text-[16px] leading-[100%] tracking-[0%] align-middle'>Join Now</button>
+                                        </div>
+                                    </div>
+                                </a>
 
 
                                 <a href="/Broucher.pdf" download className='flex justify-center mt-4 sm:mt-0'>

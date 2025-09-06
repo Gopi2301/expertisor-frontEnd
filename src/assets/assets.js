@@ -1,14 +1,14 @@
 import logo_ex from './images/logo_ex.png'
 import icon from './images/icon.svg'
 import kid_star from './images/kid_star.png'
-import creators from './images/creators.png'
-import m_creators from './images/m_creators.png'
+import creators from './images/creators.svg'
+import m_creators from './images/m_creators.svg'
 import courses from './images/courses.png'
 import consult from './images/consult.png'
 import webinars from './images/webinars.png'
 import corporates from './images/corporates.png'
 import awscard from './images/awscard.png'
-import star from './images/star.png'
+import star from './images/star.svg'
 import bulb from './images/Lightbulb.png'
 import ragu from './images/ragu.png'
 import sathish from './images/sathish.png'
@@ -111,7 +111,7 @@ import gplay_footer from './images/gplay_footer.svg'
 import refer_footer from './images/refer_footer.svg'
 import mobile_phone from './images/mobile_phone.svg'
 import learn1 from './images/learn1.png'
-import all_bundle from './images/all_bundle.svg'
+import all_bundle from './images/all_bundle.jpg'
 import learn_label from './images/learn_label.svg'
 // affilate
 import money from './images/affilate/money.svg'
@@ -180,6 +180,31 @@ import as3 from './images/ap_grow_faster/as3.svg'
 import as4 from './images/ap_grow_faster/as4.svg'
 import as5 from './images/ap_grow_faster/as5.svg'
 import as6 from './images/ap_grow_faster/as6.svg'
+import TD_income_bg from './images/3DMax/TD_income_bg.png'
+import am_bg from './images/am_bg.png'
+import fileText from './images/amazon/fileText.svg'
+import lockSimple from './images/amazon/lockSimple.svg'
+import s1 from './images/BecomeMentor/s1.svg'
+import s2 from './images/BecomeMentor/s2.svg'
+import s3 from './images/BecomeMentor/s3.svg'
+import s4 from './images/BecomeMentor/s4.svg'
+import n1 from './images/BecomeMentor/n1.svg'
+import n2 from './images/BecomeMentor/n2.svg'
+import n3 from './images/BecomeMentor/n3.svg'
+import n4 from './images/BecomeMentor/n4.svg'
+import n5 from './images/BecomeMentor/n5.svg'
+import b_ment from './images/BecomeMentor/ment.svg'
+import b_mentor_mobile from './images/BecomeMentor/b_mentor_mobile.svg'
+import squarelogo from './images/BecomeMentor/squarelogo.svg'
+import b_money from './images/BecomeMentor/b_money.svg'
+import usersthree from './images/BecomeMentor/usersthree.svg'
+import ment_1 from './images/BecomeMentor/mentors/ment_1.svg'
+import ment_2 from './images/BecomeMentor/mentors/ment_2.svg'
+import i_comma from './images/BecomeMentor/i_comma.svg'
+import i_mentor from './images/BecomeMentor/i_mentor.svg'
+import down_arrow_black from './images/down_arrow_black.svg'
+import affilate_video from './images/affilate_video.png'
+
 
 export const assets={
     logo_ex,
@@ -250,4 +275,8 @@ export const assets={
     so1,so2,so3,so4,so5,so6,so7,
     raghulan_ment,videoBg,
     as1,as2,as3,as4,as5,as6,
+    TD_income_bg,am_bg,fileText,lockSimple,
+    s1,s2,s3,s4,b_ment,n1,n2,n3,n4,n5,b_mentor_mobile,
+    squarelogo,b_money,usersthree,
+    ment_1,ment_2,i_mentor,i_comma,down_arrow_black,affilate_video
 }

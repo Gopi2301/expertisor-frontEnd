@@ -16,7 +16,7 @@ const OurMentor = ({ mentor_det }) => {
                     <div className="flex justify-between  w-full">
                         {/* Left Side Content */}
                         <div>
-                            <h6 className="font-inter font-semibold text-[36px] leading-[100%] tracking-[0] align-middle text-yellow">{mentor_det.ment_detail.name}</h6>
+                            <h6 className="font-inter font-semibold text-[24px] sm:text-[36px] leading-[100%] tracking-[0] align-middle text-yellow">{mentor_det.ment_detail.name}</h6>
                             <p className="mt-2 font-inter font-normal text-[16px] leading-[17.5px] tracking-[0] align-middle leading-trim-none text-[#8A8A8A]">{mentor_det.ment_detail.domain}</p>
 
                             <div className="sm:flex-row flex flex-col gap-2 my-3">

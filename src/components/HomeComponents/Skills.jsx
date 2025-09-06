@@ -110,7 +110,7 @@ const Skills = () => {
                     <div className='relative mt-6 sm:mt-10'>
                         {/* Left Arrow */}
 
-                        {searchCourse.length > 0 &&
+                        {/* {searchCourse.length > 0 &&
 
                             <button
                                 onClick={scrollLeft}
@@ -119,11 +119,11 @@ const Skills = () => {
                                 <FaChevronLeft />
                             </button>
 
-                        }
+                        } */}
 
                         {/* courses */}
                         {searchCourse.length == 0 ? <p className='text-yellow font-medium text-xl text-center '>Coming Soon</p> :
-                        <div ref={scrollRef} className='flex overflow-x-auto space-x-6 px-5 sm:px-10 scrollbar-hidden items-stretch'>
+                        <div ref={scrollRef} className='flex justify-center overflow-x-auto space-x-6 px-5 sm:px-10 scrollbar-hidden items-stretch'>
                             {
                                 searchCourse.map((data, i) =>
                                     data.type && data.type.toLowerCase() === "bundle" ? (
@@ -145,7 +145,7 @@ const Skills = () => {
 
 
                         {/* Right Arrow */}
-                        {searchCourse.length > 0 &&
+                        {/* {searchCourse.length > 0 &&
 
                             <button
                                 onClick={scrollRight}
@@ -154,7 +154,7 @@ const Skills = () => {
                                 <FaChevronRight />
                             </button>
 
-                        }
+                        } */}
                     </div>
 
                     {/* explore button */}

@@ -57,7 +57,7 @@ const Hero = () => {
                                 <p className='text-[#BDBDBD] mt-1'>Impacted students</p>
                             </div>
 
-                            <img src={assets.learn_label} alt="" className='absolute top-[-30px] right-[-12px] sm:top-[-40px] sm:right-[-40px] w-[60px] h-[60px] sm:w-[88px] sm:h-[88px]'/>
+                            <img src={assets.learn_label} alt="" className='absolute top-[-40px] right-[-8px] sm:top-[-40px] sm:right-[-40px] w-[60px] h-[60px] sm:w-[88px] sm:h-[88px]'/>
 
                         </div>
                     </div>

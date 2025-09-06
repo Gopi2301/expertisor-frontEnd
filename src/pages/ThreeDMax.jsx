@@ -9,6 +9,8 @@ import { pages } from '../constants/pages'
 import AboutUs from '../components/HomeComponents/AboutUs'
 import FreAQ from '../components/AffilateComponents/FreAQ'
 import PassiveIncome from '../components/AffilateComponents/PassiveIncome'
+import OfferBanner from '../components/OfferBanner'
+import BestMentors from '../components/BestMentors'
 
 
 
@@ -16,6 +18,7 @@ const ThreeDMax = () => {
   return (
     <>
       <Hero />
+      <BestMentors/>
       <SoftwareScroll />
       <Course />
       <Mentor mentor={pages.ThreeDMax.mentor_section} />
@@ -24,6 +27,9 @@ const ThreeDMax = () => {
       <PassiveIncome p_income={pages.ThreeDMax.passive_income} />
       <AboutUs />
       <FreAQ data={pages.ThreeDMax.FAQ} />
+      <div className="fixed bottom-0 left-0 w-full z-[1]">
+        <OfferBanner offer_detail={pages.marketing_affilate.OfferBanner} />
+      </div>
     </>
   )
 }

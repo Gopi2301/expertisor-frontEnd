@@ -7,7 +7,6 @@ import { assets } from '../assets/assets';
 import UserProfile from './UserProfile';
 import { logout } from '../api/apiClient';
 import { decodeJwt } from '../utils/decodeJwt';
-import { getStoredUtmParams, appendUtmParamsToUrl } from '../utils/utmUtils';
 
 const GRAPHY_URL = "https://learn.expertisoracademy.in/t/u/activecourses";
 
@@ -27,10 +26,7 @@ const Header = ({ onLoginClick }) => {
             const decodedToken = decodeJwt(parsedInfo.appToken);
             if (decodedToken && decodedToken.name) {
               setUserInfo({ name: decodedToken.name });
-              const utmParams = getStoredUtmParams();
-              const baseUrl = `${GRAPHY_URL}?ssoToken=${parsedInfo.graphyToken}`;
-              const finalUrl = appendUtmParamsToUrl(baseUrl, utmParams);
-              setDashboardUrl(finalUrl);
+              setDashboardUrl(`${GRAPHY_URL}?ssoToken=${parsedInfo.graphyToken}`);
             } else { logout(); }
           }
         }

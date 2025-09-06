@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import { assets } from '../../assets/assets'
 import { Link } from 'react-router-dom';
-
+// import { captureUTMParams } from '../../../utils/utmUtils';
 
 
 const WeDo = () => {
