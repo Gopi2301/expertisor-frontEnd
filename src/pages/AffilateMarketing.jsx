@@ -1,0 +1,30 @@
+import React from 'react'
+import Hero from '../components/AffilateComponents/Hero'
+import System from '../components/AffilateComponents/System'
+import Works from '../components/AffilateComponents/Works'
+import Mentor from '../components/AffilateComponents/Mentor'
+import StudentsSay from '../components/HomeComponents/StudentsSay'
+import AboutUs from '../components/HomeComponents/AboutUs'
+import PassiveIncome from '../components/AffilateComponents/PassiveIncome'
+import FreAQ from '../components/AffilateComponents/FreAQ'
+import AffiliateReview from '../components/AffilateComponents/AffiliateReview'
+import { pages } from '../constants/pages'
+
+
+const AffilateMarketing = () => {
+  return (
+    <div>
+      <Hero />
+      <System />
+      <Works works={pages.marketing_affilate.works}/>
+      <Mentor />
+      <StudentsSay students_say={pages.marketing_affilate.students_say_video}/>
+      <AffiliateReview review={pages?.marketing_affilate?.affiliate_review}/>
+      <PassiveIncome p_income={pages.marketing_affilate.passive_income}/>
+      <AboutUs/>
+      <FreAQ data={pages.marketing_affilate.FAQ}/>
+    </div>
+  )
+}
+
+export default AffilateMarketing
